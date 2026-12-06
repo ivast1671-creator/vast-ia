@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VAST IA</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1120;--panel:#141a2d;--line:#273050;--text:#d9deee;--mute:#7d86a6;--acc:#78aaff;--ok:#7ed6a4;--warn:#f0c674;--err:#f08a8a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root{--bg:#f5f6fb;--panel:#fff;--line:#d3d8ea;--text:#1c2340;--mute:#6a7396;--acc:#2f64d6;--ok:#1f8a58;--warn:#9a6b0a;--err:#c23b3b;color-scheme:light}}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--text);font:14px/1.6 "JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+a{color:var(--acc)}
+#app{height:100%;display:flex;flex-direction:column;max-width:960px;margin:0 auto;padding:0 16px}
+#log{flex:1;overflow-y:auto;padding:16px 0 8px}
+.welcome{border:1px solid var(--acc);border-radius:6px;padding:12px 16px;display:grid;grid-template-columns:auto 1fr;gap:4px 24px;margin-bottom:16px}
+.logo{color:var(--acc);font-weight:700;line-height:1.1;white-space:pre;font-size:13px;grid-row:span 3}
+.mute{color:var(--mute)}.acc{color:var(--acc)}.ok{color:var(--ok)}.warn{color:var(--warn)}.err{color:var(--err)}
+.row{margin:0 0 12px;white-space:pre-wrap;word-break:break-word}
+.user{background:var(--panel);border-radius:4px;padding:4px 10px}.user::before{content:"> ";color:var(--mute)}
+.say::before{content:"● ";color:var(--acc)}
+.tool::before{content:"● ";color:var(--ok)}
+.out{margin:-8px 0 12px 2px;color:var(--mute);white-space:pre-wrap;word-break:break-word}.out::before{content:"⎿  "}
+#box{display:flex;gap:8px;border:1px solid var(--line);border-radius:6px;padding:8px 12px;background:var(--panel)}
+#box:focus-within{border-color:var(--acc)}#box::before{content:">";color:var(--acc)}
+#in{flex:1;background:none;border:0;outline:0;color:var(--text);font:inherit;padding:0;min-width:0}
+#in::placeholder{color:var(--mute)}
+#hint{color:var(--mute);font-size:12px;padding:4px 4px 8px}
+@media (max-width:560px){.welcome{grid-template-columns:1fr}.logo{grid-row:auto}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="log" aria-live="polite">
+    <div class="welcome">
+      <div class="logo">╦  ╦╔═╗╔═╗╔╦╗
+╚╗╔╝╠═╣╚═╗ ║
+ ╚╝ ╩ ╩╚═╝ ╩ IA</div>
+      <div><b>VAST IA</b> <span class="mute">v1.1</span></div>
+      <div class="mute">pesquisa em segundo plano · sem API</div>
+      <div id="st" class="mute">carregando base…</div>
+    </div>
+    <div class="row mute">Pergunte sobre jogos, código ou qualquer tema da sua lista. Digite /ajuda para ver os comandos.</div>
+  </div>
+  <div id="box"><input id="in" placeholder="Pergunte algo, ex.: como criar jogo da cobrinha" autocomplete="off" aria-label="Mensagem"></div>
+  <div id="hint">/ajuda · /status · /topicos · /pesquisar tema · /limpar</div>
+</div>
+<script>
+(function(){
+var log=document.getElementById('log'),inp=document.getElementById('in'),st=document.getElementById('st');
+var base=[],atual='',hist=[],hi=0;
+var parts=location.pathname.split('/'),user=location.hostname.split('.')[0],repo=parts[1]||'vast-ia';
+var repoUrl=location.hostname.indexOf('github.io')>-1?'https://github.com/'+user+'/'+repo:null;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function el(c,h,t){var d=document.createElement('div');d.className=c;if(t)d.textContent=h;else d.innerHTML=h;log.appendChild(d);log.scrollTop=log.scrollHeight;return d}
+function quando(){if(!atual)return 'nunca';var m=Math.round((Date.now()-new Date(atual))/60000);return m<60?m+' min atrás':m<1440?Math.round(m/60)+' h atrás':Math.round(m/1440)+' d atrás'}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function buscar(q){var w=norm(q).split(/\W+/).filter(function(x){return x.length>2});if(!w.length)return[];
+  return base.map(function(i){var t=norm(i.titulo+' '+i.resumo+' '+i.topico),s=0;w.forEach(function(x){if(t.indexOf(x)>-1)s++});return{i:i,s:s}})
+   .filter(function(x){return x.s>0}).sort(function(a,b){return b.s-a.s}).slice(0,5).map(function(x){return x.i})}
+function cmd(t){var c=t.split(' ')[0],arg=t.slice(c.length).trim();
+  if(c==='/ajuda')el('row','<span class="acc">/status</span>  <span class="mute">tamanho da base e última coleta</span>\n<span class="acc">/topicos</span>  <span class="mute">temas pesquisados</span>\n<span class="acc">/pesquisar tema</span>  <span class="mute">pede uma pesquisa nova</span>\n<span class="acc">/limpar</span>  <span class="mute">limpa a tela</span>');
+  else if(c==='/limpar')log.querySelectorAll('.row.user,.row.say,.row.tool,.out').forEach(function(n){n.remove()});
+  else if(c==='/status')el('row','Base     '+base.length+' itens\nColeta   '+quando()+'\nModo     segundo plano (GitHub Actions)');
+  else if(c==='/topicos'){var s={};base.forEach(function(i){s[i.topico]=(s[i.topico]||0)+1});var k=Object.keys(s);el('row',k.length?k.map(function(x){return esc(x)+' <span class="mute">('+s[x]+')</span>'}).join('\n'):'Nenhum tema ainda.')}
+  else if(c==='/pesquisar'){if(!arg)return el('row','<span class="err">Informe o tema:</span> /pesquisar criar jogo de plataforma');
+    el('row','Para incluir <span class="acc">'+esc(arg)+'</span>, adicione essa linha ao arquivo de temas'+(repoUrl?': <a href="'+repoUrl+'/edit/main/topicos.txt" target="_blank" rel="noopener">abrir topicos.txt</a>':'.')+'\nAo salvar, a coleta roda sozinha em cerca de 1 minuto.')}
+  else el('row','<span class="err">Comando desconhecido:</span> '+esc(c))}
+function send(){var t=inp.value.trim();if(!t)return;hist.push(t);hi=hist.length;inp.value='';el('row user',t,1);
+  if(t[0]==='/')return cmd(t);
+  var r=buscar(t);
+  if(!base.length)return el('row','<span class="warn">A base ainda está vazia.</span> Rode o coletor em Actions › coletor › Run workflow.');
+  if(!r.length)return el('row','Não achei nada sobre isso na base. Use <span class="acc">/pesquisar '+esc(t)+'</span> para incluir o tema.');
+  el('row say','Encontrei '+r.length+' resultado'+(r.length>1?'s':'')+' sobre isso:');
+  r.forEach(function(i){el('row tool','<b>'+esc(i.fonte)+'</b> <a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.titulo)+'</a>');el('out',i.resumo||i.topico,1)})}
+inp.addEventListener('keydown',function(e){
+  if(e.key==='Enter'){e.preventDefault();send()}
+  else if(e.key==='ArrowUp'&&hist.length){e.preventDefault();hi=Math.max(0,hi-1);inp.value=hist[hi]}
+  else if(e.key==='ArrowDown'){hi=Math.min(hist.length,hi+1);inp.value=hist[hi]||''}});
+fetch('base.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){base=d.itens||[];atual=d.atualizado||'';st.textContent=base.length+' itens · coleta '+quando()})
+ .catch(function(){st.textContent='base vazia · aguardando primeira coleta'});
+inp.focus();
+})();
+</script>
+</body>
+</html>
