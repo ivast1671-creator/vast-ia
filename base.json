@@ -1,0 +1,269 @@
+{
+ "atualizado": "2026-12-06T03:07:56+00:00",
+ "itens": [
+  {
+   "titulo": "Herança em JavaScript",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Classes_in_JavaScript",
+   "resumo": "Com a maior parte dos detalhes principais do OOJS agora explicados, este artigo mostra como criar classes de objetos \"child\" (construtores) que herdam recursos de suas classes \"parent\". Além disso, apresentamos alguns conselhos sobre quando e onde você pode usar o OOJS e veja como as classes são tra",
+   "fonte": "MDN",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Introdução a objetos em Javascript",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects",
+   "resumo": "Em JavaScript, a maioria das coisas são objetos, desde os principais recursos do JavaScript, como arrays, até o navegador APIs construído sobre o JavaScript. Você pode até mesmo criar seus próprios objetos para encapsular funções e variáveis relacionadas em pacotes eficientes e atuar como contêinere",
+   "fonte": "MDN",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Trabalhando com texto — strings em JavaScript",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/Strings",
+   "resumo": "Agora vamos dar atenção às strings - isto é como é chamado em programação qualquer parte de texto. Neste artigo nós veremos tudo que você realmente deve saber sobre strings quando está aprendendo JavaScript. Como criar, fazer citações e como juntar strings.",
+   "fonte": "MDN",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "imthedaniels/five-bet",
+   "url": "https://github.com/imthedaniels/five-bet",
+   "resumo": "Five Bet é um site de apostas completo! Como visitante você pode visualizar jogos acontecendo em tempo real, após criar sua conta você terá um dashboard para realizar apostas, efetuar saques ou depósitos, alteração de senha ou foto de perfil e também pode consultar históricos de transações, apostas  (41 estrelas)",
+   "fonte": "GitHub",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "juliabb/super-trunfo-lol",
+   "url": "https://github.com/juliabb/super-trunfo-lol",
+   "resumo": "O desafio consiste em criar o jogo de cartas super trunfo, que coloca duas cartas diferentes com atributos para batalhar, dependendo do valor do atributo, vence a carta que tiver o maior valor. (6 estrelas)",
+   "fonte": "GitHub",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "pedrohemmel/Jogo-Da-Cobrinha",
+   "url": "https://github.com/pedrohemmel/Jogo-Da-Cobrinha",
+   "resumo": "Projeto com objetivo de criar um jogo (jogo da cobrinha) em javascript. (3 estrelas)",
+   "fonte": "GitHub",
+   "topico": "criar jogo em javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Anatomia de um vídeo game",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Games/Anatomy",
+   "resumo": "Este artigo analisa a anatomia e o fluxo de trabalho do vídeo game médio de um ponto de vista técnico, em termos de como o loop principal deve ser executado. Isso ajuda os iniciantes da arena do desenvolvimento de jogos modernos a entender o que é necessário ao construir um jogo e como os padrões da",
+   "fonte": "MDN",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Código em loop",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/Loops",
+   "resumo": "As linguagens de programação são muito úteis para concluir rapidamente tarefas repetitivas, desde vários cálculos básicos até praticamente qualquer outra situação em que você tenha muitos itens semelhantes para manipular. Aqui, veremos as estruturas de loop disponíveis no JavaScript que ajudam com e",
+   "fonte": "MDN",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "508 Loop Detected",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Reference/Status/508",
+   "resumo": "O código de resposta de erro HTTP 508 Loop Detected pode ser retornado em um contexto do protocolo Web Distributed Authoring and Versioning (WebDAV) .",
+   "fonte": "MDN",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "cosmiciron/vmprint",
+   "url": "https://github.com/cosmiciron/vmprint",
+   "resumo": "This layout engine can solve the hardest layout problems imaginable. Its output is DTP grade and deterministic. It's faster than engines written in C++ because it's not traditional. Backed by game engine tech, it has a microkernel and runs a spatial-temporal simulation instead of a giant complex pag (682 estrelas)",
+   "fonte": "GitHub",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "PubDeer/astro-loop",
+   "url": "https://github.com/PubDeer/astro-loop",
+   "resumo": "Open-source roguelike shooter for Android. Simple controls, no ads, no tracking, no internet permission. Free forever under GPLv3. (167 estrelas)",
+   "fonte": "GitHub",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "jerome-saltmarsh/dart-lemon-engine",
+   "url": "https://github.com/jerome-saltmarsh/dart-lemon-engine",
+   "resumo": "A simple canvas and game loop (52 estrelas)",
+   "fonte": "GitHub",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Strange behavior in Javascript enhanced for...in loop",
+   "url": "https://stackoverflow.com/questions/1885317/strange-behavior-in-javascript-enhanced-for-in-loop",
+   "resumo": "33 votos · 5 respostas",
+   "fonte": "Stack Overflow",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Signal 11 SIGSEGV Crash in Galaxy S3 Android WebView",
+   "url": "https://stackoverflow.com/questions/12831964/signal-11-sigsegv-crash-in-galaxy-s3-android-webview",
+   "resumo": "26 votos · 7 respostas",
+   "fonte": "Stack Overflow",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Which way is better, setInterval() or window.setInterval()?",
+   "url": "https://stackoverflow.com/questions/6944780/which-way-is-better-setinterval-or-window-setinterval",
+   "resumo": "22 votos · 7 respostas",
+   "fonte": "Stack Overflow",
+   "topico": "canvas game loop",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "APIs da Web",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Web/API",
+   "resumo": "Ao escrever código para a Web, há muitas APIs da Web disponíveis. Abaixo está uma lista de todas as APIs e interfaces (tipos de objeto) que você pode usar ao desenvolver seu aplicativo ou site da Web.",
+   "fonte": "MDN",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Conceitos da API Stream",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Web/API/Streams_API/Concepts",
+   "resumo": "A Streams API adiciona conjunto muito útil de ferramentas à plataforma web, provendo objetos que permitem ao JavaScript acessar via programação dados de stream recebidos pela rede e processá-los conforme desejado pelo desenvolvedor. Alguns conceitos e terminologias associadas a streams podem ser nov",
+   "fonte": "MDN",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Expressão da função async",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/async_function",
+   "resumo": "A palavra chave async pode ser usado para definir funções async dentro das expressões.Você tambem pode definir funções async usando a declaração de função async.",
+   "fonte": "MDN",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "manualdodev/snake-game",
+   "url": "https://github.com/manualdodev/snake-game",
+   "resumo": "Jogo da cobrinha com JavaScript (46 estrelas)",
+   "fonte": "GitHub",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "lucasrmagalhaes/snake-js",
+   "url": "https://github.com/lucasrmagalhaes/snake-js",
+   "resumo": "Nostálgico jogo da cobrinha em JavaScript. (36 estrelas)",
+   "fonte": "GitHub",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Pleiterson/snake-game-javascript",
+   "url": "https://github.com/Pleiterson/snake-game-javascript",
+   "resumo": "Game Snake criado no Bootcamp HTML Developer da Digital Innovation One. (14 estrelas)",
+   "fonte": "GitHub",
+   "topico": "jogo da cobrinha javascript",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Python",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Glossary/Python",
+   "resumo": "Python é uma linguagem de programação de alto nível e de uso geral. Ele usa uma abordagem multi-paradigma, o que significa que ele suporta procedural, orientação a objetos, e algumas construções de programação funcional.",
+   "fonte": "MDN",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Django Web Framework (Python)",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Server-side/Django",
+   "resumo": "Django é um framework de web server-side extremamente popular e repleto de características, escrito em Python. O módulo mostra por que o Django é um dos frameworks web mais populares, como configurar um ambiente de desenvolvimento e como começar a usa-lo para criar seus próprios aplicativos da Web.",
+   "fonte": "MDN",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Etiqueta básica para projetos open source",
+   "url": "https://developer.mozilla.org/pt-BR/docs/MDN/Community/Open_source_etiquette",
+   "resumo": "Se você nunca trabalhou em um projeto open source (OSP) antes, é uma boa ideia ler este artigo antes de começar a contribuir ao MDN (ou outros projetos open source). Existem algumas boas práticas para adotar que vão ajudar a garantir que você e outros contribuidores do projeto se sintam valorizados ",
+   "fonte": "MDN",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "the-akira/Python-Iluminado",
+   "url": "https://github.com/the-akira/Python-Iluminado",
+   "resumo": "Guia para Iniciantes com a Linguagem Python (207 estrelas)",
+   "fonte": "GitHub",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "matheusfelipeog/calculadora-tk",
+   "url": "https://github.com/matheusfelipeog/calculadora-tk",
+   "resumo": "Calculadora Tk - projeto para incentivar iniciantes em programação a contribuir em projetos open source. (174 estrelas)",
+   "fonte": "GitHub",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "DwarfThief/Raspagem-de-dados-para-iniciantes",
+   "url": "https://github.com/DwarfThief/Raspagem-de-dados-para-iniciantes",
+   "resumo": "Raspagem de dados para iniciante usando Scrapy e outras libs básicas (138 estrelas)",
+   "fonte": "GitHub",
+   "topico": "python para iniciantes",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Design Responsivo",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+   "resumo": "Nos primórdios do web design, páginas eram criadas para serem visualizadas em um tamanho de tela específico. Se o usuário tivesse uma tela maior ou menor do que o esperado, os resultados iam de barras de rolagem indesejadas, tamanhos de linha excessivamente longos e uso inadequado do espaço. À medid",
+   "fonte": "MDN",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "CSS layout",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout",
+   "resumo": "Neste ponto, vimos os fundamentos do CSS, como estilizar o texto e como estilizar e manipular as caixas dentro das quais seu conteúdo se encontra. Agora é hora de ver como organizar corretamente suas caixas em relação à viewport, bem como umas às outras. Cobrimos os pré-requisitos necessários, então",
+   "fonte": "MDN",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "Web Design Responsivo",
+   "url": "https://developer.mozilla.org/pt-BR/docs/Glossary/Responsive_web_design",
+   "resumo": "Web Design Responsivo (RWD em Inglês) é um conceito de desenvolvimento Web focado em fazer a experiência e comportamento de websites mais otimizada para todos os dispositivos, desde o desktop até um dispositivo móvel.",
+   "fonte": "MDN",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "AuroraDark/jogo_da_memoria",
+   "url": "https://github.com/AuroraDark/jogo_da_memoria",
+   "resumo": "Jogo da memória com contagem de erros. Layout responsivo e desenvolvido 100% no front-end utilizando apenas HTML, CSS e Javascript. (35 estrelas)",
+   "fonte": "GitHub",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "daniel-oliv3/site_r",
+   "url": "https://github.com/daniel-oliv3/site_r",
+   "resumo": "Site com layout responsivo com HTML, CSS, JavaScript, React.js, Next.js, Node.js e React Native (11 estrelas)",
+   "fonte": "GitHub",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  },
+  {
+   "titulo": "EdiJunior88/Origamid_HTML_e_CSS_para_Iniciantes",
+   "url": "https://github.com/EdiJunior88/Origamid_HTML_e_CSS_para_Iniciantes",
+   "resumo": "Front End, HTML, Tags, Acessibilidade, CSS, Grid Layout, Flexbox, Media Queries, Responsivo, VS Code e mais. (10 estrelas)",
+   "fonte": "GitHub",
+   "topico": "html css layout responsivo",
+   "data": "2026-12-06T03:07:56+00:00"
+  }
+ ]
+}
